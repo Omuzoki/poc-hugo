@@ -44,6 +44,9 @@ jobs:
       - name: Generate Git history
         run: git log --name-only --format="@@%an;;%ad;;%s" --date=format:%d/%m/%Y-%H:%M --output=git-history.txt
 
+      - name: Create empty audits folder
+        run: mkdir -p content/audits
+      
       - name: Build
         run: hugo --gc --minify --buildFuture --baseURL "${{ steps.pages.outputs.base_url }}/"
 
