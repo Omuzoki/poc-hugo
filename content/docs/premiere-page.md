@@ -42,3 +42,4 @@ enableGitInfo = true
 
 Modifiez cette page, committez avec `git commit -am "Mon changement"`, puis relancez `hugo server` : l'historique apparaît en bas de page.
 Ajout d'une petite modification.
+Et encore une autre.
