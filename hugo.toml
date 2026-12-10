@@ -2,3 +2,4 @@
 locale = 'fr-FR'
 title = 'POC Hugo'
 enableGitInfo = true
+disableKinds = ['taxonomy', 'term']

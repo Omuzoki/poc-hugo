@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>{{ .Title }}</title></head>
+<body>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <hr>
+  {{ with .GitInfo }}
+    <p>Dernière modification par <strong>{{ .AuthorName }}</strong>
+    le {{ .AuthorDate.Format "02/01/2006 15:04" }} ({{ .Subject }})</p>
+    <ul>
+      {{ range .Ancestors }}
+        <li>{{ .AuthorDate.Format "02/01/2006" }} : {{ .AuthorName }} ({{ .Subject }})</li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    <p><em>Pas d'info Git : fichier non committé.</em></p>
+  {{ end }}
+</body>
+</html>
