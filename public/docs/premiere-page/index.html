@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Première page</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <p><a href="/">← Accueil</a></p>
+  <h1>Première page</h1>
+  <p>Cette page illustre les éléments <strong>Markdown</strong> les plus courants, ainsi que le suivi des modifications par Git.</p>
+<h2 id="mise-en-forme">Mise en forme</h2>
+<p>Du texte en <strong>gras</strong>, en <em>italique</em>, ou <del>barré</del>, et un <a href="https://gohugo.io">lien vers Hugo</a>.</p>
+<blockquote>
+<p>Une citation pour mettre en valeur une remarque importante.</p>
+</blockquote>
+<h2 id="listes">Listes</h2>
+<ol>
+<li>Installer Hugo</li>
+<li>Créer le site</li>
+<li>Committer les pages</li>
+</ol>
+<ul>
+<li>Un point</li>
+<li>Un autre point
+<ul>
+<li>Un sous-point</li>
+</ul>
+</li>
+</ul>
+<h2 id="tableau">Tableau</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Champ GitInfo</th>
+					<th>Contenu</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>AuthorName</code></td>
+					<td>Auteur du dernier commit</td>
+			</tr>
+			<tr>
+					<td><code>AuthorDate</code></td>
+					<td>Date du commit</td>
+			</tr>
+			<tr>
+					<td><code>Subject</code></td>
+					<td>Message du commit</td>
+			</tr>
+			<tr>
+					<td><code>Ancestors</code></td>
+					<td>Commits précédents de la page</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="exemple-de-code">Exemple de code</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#75715e"># hugo.toml</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">enableGitInfo</span> = <span style="color:#66d9ef">true</span>
+</span></span></code></pre></div><h2 id="voir-lhistorique">Voir l&rsquo;historique</h2>
+<p>Modifiez cette page, committez avec <code>git commit -am &quot;Mon changement&quot;</code>, puis relancez <code>hugo server</code> : l&rsquo;historique apparaît en bas de page.</p>
+
+  <footer>
+    
+      <p>Dernière modification par <strong>Thomas LEBRET</strong>
+      le 10/12/2026 à 14:28 (Init avec première page)</p>
+      
+        <details>
+          <summary>Historique des modifications</summary>
+          <ul>
+            
+              <li>10/12/2026 : Thomas LEBRET (Init)</li>
+            
+          </ul>
+        </details>
+      
+    
+  </footer>
+</main>
+</body>
+</html>
