@@ -1,0 +1,68 @@
+@@Bob Durand;;10/12/2026-15:25;;Correction par Bob
+
+content/docs/premiere-page.md
+@@Alice Martin;;10/12/2026-15:25;;Ajout d'un paragraphe par Alice
+
+content/docs/premiere-page.md
+@@Thomas LEBRET;;10/12/2026-15:24;;Doc POC avec thème Frago, contenu centré
+
+.gitmodules
+content/_index.md
+content/audits/.gitkeep
+hugo.toml
+layouts/_default/single.html
+layouts/docs/list.html
+layouts/docs/single.html
+layouts/index.html
+public/categories/index.xml
+public/index.html
+public/sitemap.xml
+public/tags/index.xml
+static/style.css
+themes/frago
+tools/hugo.zip
+tools/hugo/LICENSE
+tools/hugo/README.md
+tools/hugo/hugo.exe
+@@Thomas LEBRET;;10/12/2026-14:50;;Ajout du workflow GitHub Pages
+
+.github/workflows/yugo.yaml
+.gitignore
+public/docs/index.xml
+public/docs/premiere-page/index.html
+public/index.xml
+public/sitemap.xml
+@@Thomas LEBRET;;10/12/2026-14:42;;Enrichissement du contenu et du style
+
+content/_index.md
+content/docs/premiere-page.md
+layouts/_default/single.html
+layouts/index.html
+public/docs/index.xml
+public/docs/premiere-page/index.html
+public/index.html
+public/index.xml
+public/sitemap.xml
+public/style.css
+static/style.css
+@@Thomas LEBRET;;10/12/2026-14:37;;Init
+
+hugo.toml
+layouts/_default/single.html
+layouts/index.html
+public/categories/index.xml
+public/docs/index.xml
+public/index.html
+public/index.xml
+public/sitemap.xml
+public/tags/index.xml
+@@Thomas LEBRET;;10/12/2026-14:28;;Init avec première page
+
+content/docs/premiere-page.md
+hugo.toml
+@@Thomas LEBRET;;10/12/2026-14:26;;Init
+
+.hugo_build.lock
+archetypes/default.md
+content/docs/premiere-page.md
+hugo.toml
