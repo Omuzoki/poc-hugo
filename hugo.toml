@@ -1,5 +1,11 @@
-﻿baseURL = 'https://example.org/'
-locale = 'fr-FR'
-title = 'POC Hugo'
+baseURL = "/"
+title = "POC Frago"
+theme = "frago"
 enableGitInfo = true
-disableKinds = ['taxonomy', 'term']
+
+[params]
+  organisation = "Nom complet de mon organisation"
+
+  [params.contacts]
+    email = "contact@example.org"
+    address = "1 rue Exemple, 75000 Paris"

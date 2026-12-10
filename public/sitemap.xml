@@ -1,14 +1,45 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>http://localhost:1313/docs/</loc>
-    <lastmod>2026-12-10T14:42:54+01:00</lastmod>
+<url>
+    <loc>//localhost:1313/</loc>
   </url><url>
-    <loc>http://localhost:1313/docs/premiere-page/</loc>
-    <lastmod>2026-12-10T14:42:54+01:00</lastmod>
+    <loc>//localhost:1313/audits/</loc>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-10T14:42:54+01:00</lastmod>
+    <loc>//localhost:1313/categories/</loc>
+  </url><url>
+    <loc>//localhost:1313/greenit/0.3/criteres/</loc>
+  </url><url>
+    <loc>//localhost:1313/pidila/1.0/criteres/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgaa/4.0/criteres/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgaa/4.1/criteres/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgesn/0.1/criteres/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgaa/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgaa/4.0/glossaire/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgaa/4.1/glossaire/</loc>
+  </url><url>
+    <loc>//localhost:1313/greenit/</loc>
+  </url><url>
+    <loc>//localhost:1313/pidila/</loc>
+  </url><url>
+    <loc>//localhost:1313/plans/</loc>
+  </url><url>
+    <loc>//localhost:1313/audits/projet1/</loc>
+  </url><url>
+    <loc>//localhost:1313/audits/projet2/</loc>
+  </url><url>
+    <loc>//localhost:1313/rgesn/</loc>
+  </url><url>
+    <loc>//localhost:1313/schema/</loc>
+  </url><url>
+    <loc>//localhost:1313/schemas/</loc>
+  </url><url>
+    <loc>//localhost:1313/tags/</loc>
   </url>
 </urlset>
